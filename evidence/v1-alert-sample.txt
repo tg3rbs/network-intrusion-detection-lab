@@ -1,0 +1,10 @@
+12/11/2026-20:55:02.105092  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49595 -> 192.168.122.22:110
+12/11/2026-20:55:02.205027  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:80
+12/11/2026-20:55:02.205012  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:256
+12/11/2026-20:55:02.205042  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:993
+12/11/2026-20:55:02.207249  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:995
+12/11/2026-20:55:02.207362  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:534
+12/11/2026-20:55:02.207277  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:614
+12/11/2026-20:55:02.204975  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:554
+12/11/2026-20:55:02.207394  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:10
+12/11/2026-20:55:02.207320  [**] [1:1000001:1] LAB Possible TCP SYN Scan [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.122.1:49593 -> 192.168.122.22:865

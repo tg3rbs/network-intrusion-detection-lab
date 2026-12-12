@@ -1,0 +1,1 @@
+alert tcp any any -> 192.168.122.22 any (msg:"LAB Possible TCP SYN Scan"; flags:S; flow:stateless; threshold:type both,track by_src,count 20,seconds 5; classtype:attempted-recon; sid:1000001; rev:2;)

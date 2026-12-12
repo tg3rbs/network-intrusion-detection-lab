@@ -1,0 +1,1 @@
+12/11/2026-21:04:40.707374  [**] [1:1000001:2] LAB Possible TCP SYN Scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.122.1:46206 -> 192.168.122.22:111

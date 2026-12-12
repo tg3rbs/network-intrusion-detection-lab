@@ -1,0 +1,7 @@
+# Nmap 7.991 scan initiated Fri Dec 11 20:33:21 2026 as: /usr/lib/nmap/nmap -sn -oN scans/01-host-discovery.txt 192.168.122.0/24
+Nmap scan report for 192.168.122.22
+Host is up (0.000080s latency).
+MAC Address: 52:54:00:A4:24:DB (QEMU virtual NIC)
+Nmap scan report for 192.168.122.1
+Host is up.
+# Nmap done at Fri Dec 11 20:33:24 2026 -- 256 IP addresses (2 hosts up) scanned in 3.01 seconds
