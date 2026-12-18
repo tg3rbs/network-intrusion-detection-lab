@@ -69,4 +69,73 @@ Developed a custom Suricata signature to detect elevated TCP SYN packet activity
 
 ### Version 1
 
-Implemented
+Implemented a detection filter that tracks TCP SYN
+packets by source IP, using a threshold of 20
+packets within 5 seconds.
+
+- Signature ID: 1000001
+- Revision: 1
+- Detection method: detection_filter
+- Limitation: repeated alerts after the threshold
+  is exceeded.
+
+[Version 1 rule](rules/local-v1.rules) |
+[Alert evidence](evidence/v1-alert-sample.txt)
+
+### Version 2
+
+Optimized the signature by replacing the detection
+filter with threshold-based alert rate limiting.
+
+- Signature ID: 1000001
+- Revision: 2
+- Threshold type: both
+- Tracking: source IP
+- Threshold: 20 packets within 5 seconds
+- Classification: attempted-recon
+
+This modification limits repetitive alerts while
+preserving detection of elevated TCP SYN activity.
+
+[Optimized rule](rules/local.rules) |
+[Alert evidence](evidence/v2-alert-sample.txt)
+
+## 5. Validation and Results
+
+Both signature revisions successfully detected
+reconnaissance traffic generated within the lab.
+
+| Metric | Version 1 | Version 2 |
+|---|---|---|
+| SYN scan detection | Successful | Successful |
+| Alert rate limiting | No | Yes |
+| Classification | Unclassified | Attempted Information Leak |
+| Alert priority | 3 | 2 |
+
+The recorded evidence demonstrates repeated alerts
+under the initial rule and a single recorded alert
+sample under the optimized rule.
+
+![Optimized Rule Validation](screenshots/03-optimized-rule-validation.png)
+
+## 6. Lessons Learned
+
+- Network reconnaissance generates identifiable
+  TCP traffic patterns.
+- Packet analysis supports IDS signature development.
+- Threshold-based alerting reduces repetitive alerts.
+- Alert classification improves security event triage.
+- Detection rules require validation against both
+  malicious and legitimate traffic.
+
+## 7. Future Improvements
+
+- Establish a normal network traffic baseline.
+- Measure false-positive rates and detection accuracy.
+- Automate alert analysis using Python.
+- Integrate centralized logging and monitoring.
+
+## Disclaimer
+
+All security testing was conducted against authorized
+systems within a controlled virtual homelab.
